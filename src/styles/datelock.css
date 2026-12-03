@@ -1,0 +1,47 @@
+/* date lock — ported verbatim from the source <style> block. */
+.datelock{background:var(--grad-card); color:#fff; border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-sm)}
+  .datelock-in{padding:20px 18px 22px}
+  @media (min-width:900px){ .datelock-in{padding:26px 30px 30px} }
+  .datelock h2{color:#fff}
+  .datelock .sec-head p{color:#EFE6FF}
+  .datelock .sec-head .no{background:#fff; color:var(--purple)}
+  .datelock .sec-head h2 em{background:none; -webkit-text-fill-color:#F0ABFC; color:#F0ABFC}
+  .event-chips{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px}
+  .event-chips button{border:2px solid rgba(255,255,255,.45); background:rgba(23,18,46,.25); color:#fff; border-radius:99px; padding:9px 16px; font-weight:800; font-size:.9rem}
+  .event-chips button[aria-pressed="true"]{background:#fff; border-color:#fff; color:var(--navy)}
+  .dl-grid{display:grid; gap:14px; align-items:start}
+  @media (min-width:860px){ .dl-grid{grid-template-columns:1fr 1fr} }
+  .dl-card{background:#fff; color:var(--ink); border-radius:var(--r-md); padding:16px; height:auto}
+  .dl-sub{font-size:.68rem; font-weight:800; letter-spacing:.13em; text-transform:uppercase; color:var(--purple); display:block; margin:18px 0 8px}
+  .dl-ev-pills{display:flex; flex-wrap:wrap; gap:6px}
+  .dl-ev-pills button{border:2px solid var(--lav-line); background:#fff; color:var(--muted); border-radius:99px; padding:7px 13px; font-weight:800; font-size:.84rem; min-height:2.1rem}
+  .dl-ev-pills button[aria-pressed="true"]{border-color:var(--purple); background:var(--lav-soft); color:var(--purple)}
+  .dl-avail{display:grid; gap:6px}
+  .dl-avail .av-row{display:flex; align-items:center; gap:8px; background:var(--lav-panel); border:1px solid var(--lav-line); border-radius:10px; padding:7px 10px; font-size:.84rem; font-weight:700}
+  .dl-avail .av-row .av-date{flex:1}
+  .av-chip{font-size:.7rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; padding:4px 9px; border-radius:99px; white-space:nowrap}
+  .av-open{background:#DFF3E2; color:#14632F} .av-few{background:#FBEED3; color:#7A5205} .av-taken{background:#FBE3F3; color:#A21CAF}
+  .dl-slots{display:flex; flex-wrap:wrap; gap:6px}
+  .dl-slots button{border:2px solid var(--lav-line); background:#fff; color:var(--muted); border-radius:99px; padding:7px 14px; font-weight:800; font-size:.86rem; min-height:2.1rem}
+  .dl-slots button[aria-pressed="true"]{border-color:var(--navy); background:var(--navy); color:#fff}
+  .dl-break{background:var(--lav-soft); border:1px solid var(--lav-line); border-radius:10px; padding:10px 12px; display:grid; gap:6px; font-size:.88rem; font-weight:700}
+  .dl-break .row{display:flex; justify-content:space-between; gap:10px}
+  .dl-break .row b{font-family:"Archivo",sans-serif; white-space:nowrap}
+  .dl-break .row.total{border-top:1px dashed var(--lav-line); padding-top:6px}
+  .dl-card h3{margin:0 0 10px; font-family:"Archivo",sans-serif; font-size:1.12rem; text-transform:uppercase}
+  .dl-card label{font-size:.68rem; font-weight:800; letter-spacing:.13em; text-transform:uppercase; color:var(--purple); display:block; margin-bottom:4px}
+  .dl-card input[type="date"]{width:100%; font:inherit; font-weight:700; padding:10px; border:2px solid var(--lav-line); border-radius:10px; background:#fff; color:var(--ink)}
+  .dl-branch{display:flex; gap:8px; margin-top:12px}
+  .dl-branch button{flex:1; border:2px solid var(--lav-line); background:#fff; border-radius:10px; font-weight:800; padding:9px; color:var(--muted)}
+  .dl-branch button[aria-pressed="true"]{border-color:var(--purple); background:var(--lav-soft); color:var(--purple)}
+  .status-pill{display:inline-flex; align-items:center; gap:8px; font-weight:800; border-radius:99px; padding:8px 14px; font-size:.92rem; margin-bottom:10px}
+  .status-pill .dot{width:10px; height:10px; border-radius:50%; background:currentColor}
+  .st-open{background:#DFF3E2; color:#14632F}
+  .st-few{background:#FBEED3; color:#7A5205}
+  .st-taken{background:#FBE3F3; color:#A21CAF}
+  .dl-rows{display:grid; gap:7px; font-size:.92rem; font-weight:600}
+  .dl-rows .row{display:flex; justify-content:space-between; gap:12px; border-bottom:1px dashed var(--lav-line); padding-bottom:6px}
+  .dl-rows .row b{font-family:"Archivo",sans-serif; font-size:1rem; white-space:nowrap}
+  .dl-rules{margin:12px 0; padding:10px 12px; background:var(--lav-soft); border:1px solid var(--lav-line); border-radius:10px; font-size:.84rem; font-weight:600; color:var(--navy-2)}
+  .dl-card .btn{width:100%}
+  .dl-alt{margin-top:9px; text-align:center}

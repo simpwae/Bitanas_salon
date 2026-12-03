@@ -1,0 +1,20 @@
+/* look board — ported verbatim from the source <style> block. */
+.lookboard{background:#fff; border:1px solid var(--lav-line); border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-sm)}
+  .look-tabs{display:flex; overflow-x:auto; scrollbar-width:none; background:var(--lav-soft); border-bottom:1px solid var(--lav-line)}
+  .look-tabs::-webkit-scrollbar{display:none}
+  .look-tabs button{flex:1 0 auto; border:0; background:transparent; color:var(--muted); font-weight:800; font-size:.88rem; padding:13px 16px; border-bottom:3px solid transparent}
+  .look-tabs button[aria-selected="true"]{background:#fff; color:var(--ink); border-bottom-color:var(--pink)}
+  .look-body{display:grid}
+  @media (min-width:860px){ .look-body{grid-template-columns:.92fr 1.08fr} }
+  .look-photo{position:relative; min-height:320px}
+  .look-photo img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
+  .look-photo .from-tag{position:absolute; left:12px; bottom:12px; background:var(--navy); color:#fff; font-weight:800; padding:8px 12px; border-radius:99px; font-size:.85rem; box-shadow:var(--shadow-sm)}
+  .look-photo .from-tag b{font-family:"Archivo",sans-serif; font-size:1.1rem; color:#F0ABFC}
+  .look-info{padding:18px}
+  .look-info h3{font-family:"Archivo",sans-serif; font-size:1.5rem; margin:0 0 4px; font-weight:900; text-transform:uppercase}
+  .look-info .look-line{color:var(--muted); font-weight:600; margin:0 0 14px}
+  .look-specs{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:14px}
+  .spec{background:var(--lav-panel); border:1px solid var(--lav-line); border-radius:var(--r-sm); padding:9px 11px}
+  .spec b{display:block; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--purple); margin-bottom:2px}
+  .spec span{font-weight:700; font-size:.88rem}
+  .look-actions{display:flex; gap:8px; flex-wrap:wrap}

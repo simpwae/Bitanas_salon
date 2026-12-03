@@ -1,0 +1,19 @@
+/* timeline + promise — ported verbatim from the source <style> block. */
+.timeline{display:flex; gap:0; overflow-x:auto; scrollbar-width:none; padding:6px 2px 10px}
+  .timeline::-webkit-scrollbar{display:none}
+  .tl-step{flex:1 0 128px; position:relative; padding:0 10px 0 0}
+  .tl-step::before{content:""; position:absolute; top:21px; left:34px; right:-6px; border-top:3px dashed var(--violet)}
+  .tl-step:last-child::before{display:none}
+  .tl-dot{width:44px; height:44px; border-radius:50%; background:var(--grad-card); color:#fff; display:flex; align-items:center; justify-content:center; font-family:"Archivo",sans-serif; font-weight:900; border:3px solid #fff; box-shadow:var(--shadow-sm); position:relative; z-index:1}
+  .tl-step b{display:block; margin-top:9px; font-size:.9rem}
+  .tl-step span{font-size:.78rem; color:var(--muted); font-weight:600; display:block; line-height:1.4}
+  .tl-step .tm{font-family:"Archivo",sans-serif; color:var(--purple); font-weight:900; font-size:.95rem}
+  .promise-grid{display:grid; gap:10px; margin-top:14px}
+  @media (min-width:760px){ .promise-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (min-width:1020px){ .promise-grid{grid-template-columns:repeat(4,1fr)} }
+  .promise{background:var(--lav-panel); color:var(--text); border:1px solid var(--lav-line); border-radius:var(--r-md); padding:15px; border-bottom:4px solid var(--violet)}
+  .promise b{font-family:"Archivo",sans-serif; font-size:1.02rem; display:block; margin-bottom:4px; color:var(--ink); text-transform:uppercase}
+  .promise p{margin:0; font-size:.85rem; color:var(--muted); font-weight:600}
+  .promise:nth-child(2){background:var(--grad-card); border-color:transparent}
+  .promise:nth-child(2) b{color:#fff}
+  .promise:nth-child(2) p{color:#EFE6FF}
