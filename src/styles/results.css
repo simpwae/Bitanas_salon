@@ -1,0 +1,16 @@
+/* before / after — ported verbatim from the source <style> block. */
+.ba{background:#fff; border:1px solid var(--lav-line); border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-sm)}
+  .ba-stage{position:relative; aspect-ratio:4/3.4; max-height:560px; overflow:hidden; touch-action:none; background:#000}
+  @media (min-width:860px){ .ba-stage{aspect-ratio:16/8.2} }
+  .ba-stage img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 25%}
+  .ba-after{clip-path:inset(0 0 0 var(--pos,50%))}
+  .ba-handle{position:absolute; top:0; bottom:0; left:var(--pos,50%); width:3px; background:#fff; transform:translateX(-50%); z-index:3; pointer-events:none}
+  .ba-knob{position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:52px; height:52px; border-radius:50%; background:var(--grad-card); color:#fff;
+    display:flex; align-items:center; justify-content:center; font-weight:900; font-size:1.05rem; border:3px solid #fff; box-shadow:var(--shadow-sm)}
+  .ba-tag{position:absolute; top:12px; z-index:2; background:rgba(23,18,46,.82); color:#fff; font-weight:800; font-size:.74rem; letter-spacing:.12em; text-transform:uppercase; padding:6px 11px; border-radius:99px}
+  .ba-tag.before{left:12px} .ba-tag.after{right:12px; background:var(--grad-card)}
+  .ba-range{position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:ew-resize; z-index:4; margin:0}
+  .ba-meta{display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:14px 16px}
+  .ba-meta .chip{background:var(--lav-panel); border:1px solid var(--lav-line); border-radius:99px; padding:7px 12px; font-weight:800; font-size:.83rem}
+  .ba-meta .chip b{color:var(--purple)}
+  .ba-meta a{margin-left:auto}

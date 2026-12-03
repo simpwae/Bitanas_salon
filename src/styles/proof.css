@@ -1,0 +1,13 @@
+/* proof band — ported verbatim from the source <style> block. */
+.proof{background:var(--lav-panel); color:var(--text); border:1px solid var(--lav-line); border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-sm)}
+  .proof-in{display:grid}
+  @media (min-width:900px){ .proof-in{grid-template-columns:1fr 1fr 1fr} }
+  .proof-cell{padding:20px; border-bottom:1px solid var(--lav-line)}
+  @media (min-width:900px){ .proof-cell{border-bottom:0; border-right:1px solid var(--lav-line)} .proof-cell:last-child{border-right:0} }
+  .proof-cell .big{font-family:"Archivo",sans-serif; font-weight:900; font-size:2.5rem; line-height:1;
+    background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .proof-cell .stars{color:var(--pink); font-size:1.15rem; letter-spacing:.2em}
+  .proof-cell h3{font-family:"Archivo",sans-serif; margin:0 0 5px; font-size:1.18rem; color:var(--ink); text-transform:uppercase}
+  .proof-cell p{margin:0; font-size:.9rem; color:var(--muted); font-weight:600}
+  .proof-cell p b{color:var(--ink)}
+  .proof-cell a{color:var(--purple); font-weight:800}

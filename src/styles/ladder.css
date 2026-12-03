@@ -1,0 +1,21 @@
+/* hair ladder — ported verbatim from the source <style> block. */
+.ladder{background:var(--lav-panel); color:var(--text); border:1px solid var(--lav-line); border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-sm)}
+  .ladder-in{display:grid; gap:0}
+  @media (min-width:860px){ .ladder-in{grid-template-columns:300px 1fr} }
+  .strand-box{padding:22px 18px; background:linear-gradient(180deg,#fff, var(--lav-soft)); display:flex; gap:16px; align-items:stretch; border-right:1px solid var(--lav-line)}
+  .strand-svg{flex:0 0 92px}
+  .strand-levels{display:flex; flex-direction:column; justify-content:space-between; padding:6px 0}
+  .strand-levels button{background:transparent; border:0; color:var(--muted); text-align:left; font-weight:800; font-size:.85rem; padding:6px 8px; border-radius:8px; min-height:2rem}
+  .strand-levels button[aria-pressed="true"]{color:var(--purple); background:rgba(139,92,246,.12)}
+  .strand-levels button small{display:block; font-weight:600; font-size:.7rem; color:var(--muted)}
+  .ladder-body{padding:20px 18px 22px}
+  .ladder-body h3{font-family:"Archivo",sans-serif; font-size:1.35rem; margin:0 0 4px; text-transform:uppercase}
+  .ladder-body>p{color:var(--muted); font-weight:600; margin:0 0 14px; font-size:.92rem}
+  .treat-rows{display:grid; gap:10px}
+  .treat{display:flex; align-items:center; gap:12px; background:#fff; border:1px solid var(--lav-line); border-radius:var(--r-md); padding:12px 14px}
+  .treat .nm{flex:1}
+  .treat .nm b{font-family:"Archivo",sans-serif; font-size:1.05rem; display:block}
+  .treat .nm span{font-size:.78rem; color:var(--muted); font-weight:600}
+  .treat .pr{font-family:"Archivo",sans-serif; font-weight:900; font-size:1.3rem; white-space:nowrap;
+    background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .treat a{background:var(--wa); color:#fff; text-decoration:none; font-weight:800; font-size:.8rem; padding:9px 14px; border-radius:99px; white-space:nowrap}

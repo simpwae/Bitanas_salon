@@ -1,0 +1,21 @@
+/* Bitana's global styles — split by component/section, mirroring the source's own section comments.
+   Each file under src/styles/ is a verbatim port of the matching block of the original <style>. */
+@import "../styles/base.css";
+@import "../styles/topbar.css";
+@import "../styles/hero.css";
+@import "../styles/scaffolding.css";
+@import "../styles/looks.css";
+@import "../styles/datelock.css";
+@import "../styles/slotfinder.css";
+@import "../styles/prices.css";
+@import "../styles/ladder.css";
+@import "../styles/builders.css";
+@import "../styles/results.css";
+@import "../styles/morning.css";
+@import "../styles/artists.css";
+@import "../styles/proof.css";
+@import "../styles/faq.css";
+@import "../styles/branches.css";
+@import "../styles/final.css";
+@import "../styles/pitch.css";
+@import "../styles/stickybar.css";

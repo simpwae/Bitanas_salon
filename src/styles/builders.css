@@ -1,0 +1,28 @@
+/* builders shared — ported verbatim from the source <style> block. */
+.builder{background:#fff; border:1px solid var(--lav-line); border-radius:var(--r-lg); box-shadow:var(--shadow-sm); overflow:hidden}
+  .builder-in{display:grid; align-items:start}
+  @media (min-width:900px){ .builder-in{grid-template-columns:1.25fr .75fr} }
+  .sum-trust{display:flex; flex-wrap:wrap; gap:6px}
+  .sum-trust span{background:rgba(255,255,255,.1); border:1px solid rgba(216,180,254,.4); color:#EFE6FF; font-size:.74rem; font-weight:800; padding:6px 10px; border-radius:99px}
+  .sum-callrow{display:flex; gap:8px; flex-wrap:wrap}
+  .sum-callrow a{flex:1; text-align:center; text-decoration:none; font-weight:800; font-size:.84rem; padding:10px 12px; border-radius:99px; background:#fff; color:var(--navy); white-space:nowrap}
+  .sum-callrow a.dark{background:rgba(255,255,255,.12); color:#fff; border:1.5px solid rgba(255,255,255,.55)}
+  .opt-list{padding:16px; display:grid; gap:8px}
+  .opt{display:flex; align-items:center; gap:12px; width:100%; text-align:left; background:var(--lav-panel); border:2px solid var(--lav-line); border-radius:var(--r-md); padding:11px 13px; color:var(--text)}
+  .opt .tick{flex:0 0 auto; width:26px; height:26px; border-radius:8px; border:2px solid var(--violet); display:flex; align-items:center; justify-content:center; font-weight:900; color:transparent; background:transparent}
+  .opt[aria-pressed="true"]{border-color:var(--violet); background:#F1E8FD}
+  .opt[aria-pressed="true"] .tick{background:var(--grad-card); border-color:transparent; color:#fff}
+  .opt .nm{flex:1}
+  .opt .nm b{display:block; font-size:.95rem}
+  .opt .nm span{font-size:.78rem; color:var(--muted); font-weight:600}
+  .opt .pr{font-weight:800; font-family:"Archivo",sans-serif; font-size:1.02rem; white-space:nowrap}
+  .sum-panel{background:var(--navy); color:#fff; padding:18px; display:flex; flex-direction:column; gap:10px}
+  .sum-panel h3{font-family:"Archivo",sans-serif; margin:0; font-size:1.22rem; color:#fff; text-transform:uppercase}
+  .sum-row{display:flex; justify-content:space-between; gap:10px; font-weight:700; font-size:.92rem; border-bottom:1px dashed rgba(216,180,254,.35); padding-bottom:7px}
+  .sum-row b{font-family:"Archivo",sans-serif; white-space:nowrap}
+  .sum-total{display:flex; justify-content:space-between; align-items:baseline; gap:10px}
+  .sum-total .lbl{font-size:.72rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#D8B4FE}
+  .sum-total .val{font-family:"Archivo",sans-serif; font-weight:900; font-size:2rem; color:#fff}
+  .sum-panel .btn{width:100%}
+  .sum-note{font-size:.78rem; color:#CFC6E8; font-weight:600}
+  .save-chip{display:inline-flex; background:var(--grad-card); color:#fff; font-weight:800; font-size:.82rem; padding:6px 12px; border-radius:99px}

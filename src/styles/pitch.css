@@ -1,0 +1,12 @@
+/* branch note + pitch strip — ported verbatim from the source <style> block. */
+.branch-note{background:var(--lav-soft); border:1px solid var(--lav-line); border-radius:var(--r-md); padding:11px 14px; font-weight:700; font-size:.9rem; color:var(--navy-2); margin:0 0 14px}
+  .pitch{background:var(--navy); color:#fff; border-radius:var(--r-lg); padding:22px 20px 24px; box-shadow:var(--shadow-sm); border-top:4px solid var(--pink)}
+  .pitch-tag{display:inline-block; background:var(--grad-card); color:#fff; font-size:.68rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; padding:6px 12px; border-radius:99px}
+  .pitch h2{font-family:"Archivo",sans-serif; font-weight:900; font-size:clamp(1.5rem,5vw,2.1rem); margin:12px 0 14px; color:#fff; text-transform:uppercase}
+  .pitch-grid{display:grid; gap:10px}
+  @media (min-width:760px){ .pitch-grid{grid-template-columns:1fr 1fr} }
+  .pitch-item{background:rgba(255,255,255,.06); border:1px solid rgba(216,180,254,.3); border-radius:var(--r-md); padding:13px 15px}
+  .pitch-item b{font-family:"Archivo",sans-serif; font-size:1.02rem; display:block; margin-bottom:3px; color:#fff; text-transform:uppercase}
+  .pitch-item p{margin:0; font-size:.87rem; color:#CFC6E8; font-weight:600}
+  .pitch-item.alert{border-color:#FB7185; background:rgba(244,63,94,.13)}
+  .pitch-item.alert b{color:#FDA4AF}
