@@ -3,6 +3,7 @@ import { Booking } from "@/components/Booking";
 import { BotanicalArtwork } from "@/components/hero/BotanicalArtwork";
 import { FloralMotionControl } from "@/components/hero/FloralMotionControl";
 import { OccasionServices } from "@/components/services/OccasionServices";
+import { ServiceMenu } from "@/components/services/ServiceMenu";
 import { BridalExperience } from "@/components/bridal/BridalExperience";
 import { BeautyGuide } from "@/components/faq/BeautyGuide";
 import { BRANCHES } from "@/data/branches";
@@ -24,6 +25,7 @@ export default function Home() {
       <FloralMotionControl />
     </section>
     <OccasionServices />
+    <ServiceMenu />
     <BridalExperience />
     <Booking />
     <section className="locations wrap" id="locations">

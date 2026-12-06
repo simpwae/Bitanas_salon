@@ -12,13 +12,13 @@
 .service-choice__copy small{font:400 .875rem/1.5 var(--font-body);color:#62545d}
 .service-choice__arrow{font-size:1.25rem;justify-self:end;transition:transform .25s ease}
 .service-choice[aria-pressed="true"] .service-choice__arrow,.service-choice:hover .service-choice__arrow{transform:translate(3px,-3px)}
-.services-showcase__booking{display:inline-flex;gap:2rem;margin-top:2rem;padding-bottom:.35rem;border-bottom:1px solid currentColor;color:#762f59;text-decoration:none;font-size:.85rem;font-weight:800}
-.services-showcase__note{margin:2rem 0 0;color:#756673;font-size:.75rem;line-height:1.5}
+.services-showcase__actions{display:flex;flex-wrap:wrap;gap:.75rem 1.75rem;margin-top:1.5rem}
+.services-showcase__booking{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;color:#762f59;text-underline-offset:.32em;font-size:.85rem;font-weight:800}
 .services-showcase__visual{width:100%;max-width:390px;justify-self:center}
 .services-showcase__photo{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:48% 48% 2px 2px;background:#d9c1bb}
 .services-showcase__photo img{object-fit:cover;opacity:0;transform:scale(1.035);transition:opacity .55s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
 .services-showcase__photo img.is-active{opacity:1;transform:scale(1)}
 .services-showcase__caption{display:flex;justify-content:space-between;gap:1rem;margin:1rem 0 0;font:700 .85rem/1.4 var(--font-body);color:#593d4e}
 .services-showcase__caption span{font:600 .68rem/1.5 var(--font-body);letter-spacing:.08em;text-transform:uppercase;color:#806b79}
-@media(max-width:767px){.services-showcase{padding:4.5rem 24px 4rem;border-top-width:10px}.services-showcase::before{top:-6px}.services-showcase__inner{grid-template-columns:1fr;gap:3rem}.services-showcase__heading h2{font-size:clamp(2.65rem,10vw,3.5rem)}.services-showcase__list{margin-top:2rem}.service-choice{grid-template-columns:2rem 1fr 1.5rem;gap:.5rem}.services-showcase__visual{width:min(80%,320px)}.services-showcase__note{margin-top:1.5rem}}
+@media(max-width:767px){.services-showcase{padding:4.5rem 24px 4rem;border-top-width:10px}.services-showcase::before{top:-6px}.services-showcase__inner{grid-template-columns:1fr;gap:3rem}.services-showcase__heading h2{font-size:clamp(2.65rem,10vw,3.5rem)}.services-showcase__list{margin-top:2rem}.service-choice{grid-template-columns:2rem 1fr 1.5rem;gap:.5rem}.services-showcase__visual{width:min(80%,320px)}}
 @media(prefers-reduced-motion:reduce){.service-choice,.service-choice__arrow,.services-showcase__photo img{transition:none}}

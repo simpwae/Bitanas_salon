@@ -28,8 +28,10 @@ export function OccasionServices() {
               </button>
             ))}
           </div>
-          <a className="services-showcase__booking" href="#booking">Ask about a service <span aria-hidden="true">↗</span></a>
-          <p className="services-showcase__note">Services and prices can vary by branch. Ask the team for a current quote.</p>
+          <div className="services-showcase__actions">
+            <a className="services-showcase__booking" href="#service-menu">Browse services &amp; prices</a>
+            <a className="services-showcase__booking" href="#booking">Ask about a service <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
         <div className="services-showcase__visual">
           <div className="services-showcase__photo" aria-live="polite">
