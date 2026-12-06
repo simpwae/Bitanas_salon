@@ -35,7 +35,7 @@ export function Booking() {
   const [treatmentId, setTreatmentId] = useState("");
   const [serviceId, setServiceId] = useState("");
   const [date, setDate] = useState("");
-  const [minDate] = useState(() => new Date().toISOString().slice(0, 10));
+  const [minDate, setMinDate] = useState("");
   const [entered, setEntered] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
   const panelHeadingRef = useRef<HTMLHeadingElement>(null);
@@ -50,7 +50,13 @@ export function Booking() {
     observer.observe(section); return () => observer.disconnect();
   }, []);
   useEffect(() => { if (previousStep.current !== step) { panelHeadingRef.current?.focus(); previousStep.current = step; } }, [step]);
-  const goToStep = (next: Step) => setStep(next);
+  const goToStep = (next: Step) => {
+    if (next === 3) {
+      const today = new Date();
+      setMinDate(`${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`);
+    }
+    setStep(next);
+  };
   const chooseTreatment = (id: string) => { setTreatmentId(id); setServiceId(""); };
   const dateFormat = (style: "long" | "short") => new Intl.DateTimeFormat("en-PK", { day: "numeric", month: style, year: "numeric" }).format(new Date(`${date}T12:00:00`));
   const message = ["Hello! I would like to enquire about an appointment.", "", `Branch: ${branch}`, ...(selectedService ? [`Service: ${selectedService.name}`] : []), ...(date ? [`Preferred date: ${dateFormat("long")}`] : []), "", "Please confirm availability. Thank you."].join("\n");
