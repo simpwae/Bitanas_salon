@@ -1,5 +1,7 @@
 # Bitana's Salon — Redesign Pitch
 
+> Draft customer site: portfolio photographs and branch details are placeholders pending salon approval. Verify contact numbers, addresses, services and prices, and replace the photographs before publishing. The current booking form sends a WhatsApp request; it does not show live availability or confirm an appointment.
+
 Redesign concept for bitanas.com, built by Solown as a pitch to Bitana's Salon (Peshawar + Islamabad).
 
 ## Live site

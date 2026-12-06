@@ -1,6 +1,6 @@
 /* branch note + pitch strip — ported verbatim from the source <style> block. */
 .branch-note{background:var(--lav-soft); border:1px solid var(--lav-line); border-radius:var(--r-md); padding:11px 14px; font-weight:700; font-size:.9rem; color:var(--navy-2); margin:0 0 14px}
-  .pitch{background:var(--navy); color:#fff; border-radius:var(--r-lg); padding:22px 20px 24px; box-shadow:var(--shadow-sm); border-top:4px solid var(--pink)}
+  .pitch{background:var(--navy); color:#fff; border-radius:var(--r-lg); padding:22px 20px 24px; box-shadow:var(--shadow-sm)}
   .pitch-tag{display:inline-block; background:var(--grad-card); color:#fff; font-size:.68rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; padding:6px 12px; border-radius:99px}
   .pitch h2{font-family:"Archivo",sans-serif; font-weight:900; font-size:clamp(1.5rem,5vw,2.1rem); margin:12px 0 14px; color:#fff; text-transform:uppercase}
   .pitch-grid{display:grid; gap:10px}

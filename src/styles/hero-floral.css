@@ -1,0 +1,189 @@
+.hero-floral {
+  --floral-ivory: #faf7f2;
+  --floral-blush: #efd7dc;
+  --floral-mauve: #c8a8b8;
+  --floral-rose: #d5a6b7;
+  --floral-plum: #6a3d5a;
+  --floral-stem: #a89a93;
+  --floral-leaf: #a8b5a2;
+  --floral-size: clamp(168px, 17vw, 300px);
+  --floral-ease: cubic-bezier(.2, .68, .28, 1);
+  --floral-finish: 2200ms;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.intro-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.floral-corner {
+  position: absolute;
+  width: var(--floral-size);
+  opacity: .73;
+}
+
+.floral-corner svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.floral-top-left {
+  top: calc(var(--site-header-height) - 22px);
+  left: -10px;
+  transform-origin: left top;
+}
+
+.floral-top-right {
+  top: calc(var(--site-header-height) - 12px);
+  right: -22px;
+  width: calc(var(--floral-size) * .78);
+  opacity: .58;
+  transform-origin: right top;
+}
+
+.floral-bottom-left {
+  bottom: -33px;
+  left: -10px;
+  transform-origin: left bottom;
+}
+
+.floral-bottom-right {
+  bottom: -20px;
+  right: -16px;
+  width: calc(var(--floral-size) * .85);
+  opacity: .66;
+  transform-origin: right bottom;
+}
+
+.floral-stem {
+  fill: none;
+  stroke: var(--floral-stem);
+  stroke-linecap: round;
+  stroke-width: 2.6;
+}
+
+.floral-secondary { stroke-width: 1.35; }
+.floral-petal { fill: var(--floral-blush); stroke: var(--floral-mauve); stroke-width: .65; }
+.floral-top-right .floral-petal,
+.floral-bottom-left .floral-petal { fill: var(--floral-ivory); }
+.floral-petal-vein { fill: none; stroke: var(--floral-rose); stroke-width: .65; opacity: .7; }
+.floral-stamens { fill: none; stroke: var(--floral-plum); stroke-width: .7; }
+.floral-anthers { stroke: var(--floral-plum); stroke-width: 2; stroke-linecap: round; }
+.floral-center { fill: var(--floral-rose); }
+.floral-bud { fill: var(--floral-rose); stroke: var(--floral-plum); stroke-width: .75; }
+.floral-sepal { fill: var(--floral-plum); }
+.floral-leaf { fill: var(--floral-leaf); stroke: var(--floral-stem); stroke-width: .6; opacity: .66; }
+
+.floral-motion-control {
+  display: none;
+  position: absolute;
+  z-index: 2;
+  inset-inline-start: 50%;
+  bottom: 12px;
+  translate: -50% 0;
+  border: 1px solid rgb(250 247 242 / .55);
+  border-radius: 999px;
+  padding: 6px 12px;
+  background: #382832;
+  color: #faf7f2;
+  font-size: .75rem;
+  white-space: nowrap;
+}
+
+.floral-motion-control:focus-visible { outline-color: #faf7f2; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .intro[data-floral-entrance] .floral-motion-control { display: block; }
+
+  .intro[data-floral-entrance="play"] .floral-primary {
+    stroke-dasharray: 1;
+    animation: floral-grow 920ms var(--floral-ease) var(--stem-delay) backwards;
+  }
+
+  .intro[data-floral-entrance="play"] .floral-secondary {
+    stroke-dasharray: 1;
+    animation: floral-grow 410ms var(--floral-ease) var(--twig-delay) backwards;
+  }
+
+  .intro[data-floral-entrance="play"] .floral-bloom {
+    animation: floral-bloom 440ms var(--floral-ease) var(--bloom-delay) backwards;
+  }
+
+  .intro[data-floral-entrance="play"] .floral-leaf {
+    animation: floral-leaf-in 360ms ease-out calc(var(--twig-delay) + 245ms) backwards;
+  }
+
+  .intro[data-floral-entrance] .floral-corner {
+    animation: floral-sway var(--sway-period) ease-in-out var(--floral-finish) infinite;
+  }
+
+  .intro[data-floral-entrance] .floral-twig {
+    /* The wrapping translate puts SVG coordinate (0, 0) at the twig joint. */
+    transform-origin: 0 0;
+    animation: floral-flex var(--sway-period) ease-in-out calc(var(--floral-finish) + 650ms) infinite;
+  }
+
+  .intro[data-floral-entrance="play"] .intro-image img {
+    animation: floral-image-in 1000ms ease-out backwards;
+  }
+
+  .intro[data-floral-entrance="play"] .intro-copy :is(.intro-label, h1 span, p, .intro-actions) {
+    animation: floral-copy-in 580ms ease-out var(--copy-delay, 100ms) backwards;
+  }
+
+  .intro h1 span:first-child { --copy-delay: 150ms; }
+  .intro h1 span:last-child { --copy-delay: 250ms; }
+  .intro-copy > p { --copy-delay: 350ms; }
+  .intro-actions { --copy-delay: 450ms; }
+
+  .intro[data-floral-entrance]:is([data-floral-paused], [data-floral-suspended]) :is(
+    .floral-corner, .floral-twig, .floral-stem, .floral-bloom, .floral-leaf,
+    .intro-image img, .intro-copy :is(.intro-label, h1 span, p, .intro-actions)
+  ) {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes floral-grow {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes floral-bloom {
+  from { opacity: 0; transform: scale(.45); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes floral-leaf-in { from { opacity: 0; } }
+@keyframes floral-image-in { from { opacity: .88; } }
+@keyframes floral-copy-in { from { opacity: .94; } }
+
+@keyframes floral-sway {
+  0%, 100% { transform: rotate(0deg); }
+  27% { transform: rotate(var(--sway-angle)); }
+  72% { transform: rotate(calc(var(--sway-angle) * -.7)); }
+}
+
+@keyframes floral-flex {
+  0%, 100% { transform: rotate(0deg); }
+  32% { transform: rotate(calc(var(--sway-angle) * -.4)); }
+  77% { transform: rotate(calc(var(--sway-angle) * .3)); }
+}
+
+@media (max-width: 1023px) {
+  .hero-floral { --floral-size: clamp(128px, 19vw, 184px); }
+}
+
+@media (max-width: 767px) {
+  .hero-floral { --floral-size: clamp(96px, 31vw, 140px); }
+  .floral-top-right, .floral-bottom-left { visibility: hidden; }
+  .floral-top-left { top: calc(var(--site-header-height) + 8px); }
+  .floral-bottom-right { right: -10px; bottom: -10px; }
+}

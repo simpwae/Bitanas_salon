@@ -11,7 +11,7 @@
   .promise-grid{display:grid; gap:10px; margin-top:14px}
   @media (min-width:760px){ .promise-grid{grid-template-columns:repeat(2,1fr)} }
   @media (min-width:1020px){ .promise-grid{grid-template-columns:repeat(4,1fr)} }
-  .promise{background:var(--lav-panel); color:var(--text); border:1px solid var(--lav-line); border-radius:var(--r-md); padding:15px; border-bottom:4px solid var(--violet)}
+  .promise{background:var(--lav-panel); color:var(--text); border:1px solid var(--lav-line); border-radius:var(--r-md); padding:15px}
   .promise b{font-family:"Archivo",sans-serif; font-size:1.02rem; display:block; margin-bottom:4px; color:var(--ink); text-transform:uppercase}
   .promise p{margin:0; font-size:.85rem; color:var(--muted); font-weight:600}
   .promise:nth-child(2){background:var(--grad-card); border-color:transparent}

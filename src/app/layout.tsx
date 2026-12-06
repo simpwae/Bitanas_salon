@@ -1,47 +1,27 @@
 import type { Metadata, Viewport } from "next";
+import { Archivo, Cormorant_Garamond, Manrope, Noto_Nastaliq_Urdu } from "next/font/google";
+import { SiteHeader } from "@/components/layout/SiteHeader";
 import "./globals.css";
-import { SiteProvider } from "@/components/SiteContext";
-import { TopBar } from "@/components/layout/TopBar";
-import { Footer } from "@/components/layout/Footer";
-import { StickyBar } from "@/components/layout/StickyBar";
-
-/** Title + description taken verbatim from the source <head>. */
-export const metadata: Metadata = {
-  title: "Bitana's — Bridal & Salon, Peshawar · Islamabad",
-  description:
-    "Baraat makeup from Rs. 30,000. Real prices, real work, dates locked on WhatsApp. Bitana's salon — Hayatabad, Peshawar and Islamabad.",
-  icons: { icon: "data:," },
-};
-
-/** Source: <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"> + color-scheme light. */
-export const viewport: Viewport = {
-  width: "device-width",
-  initialScale: 1,
-  viewportFit: "cover",
-  colorScheme: "light",
-};
-
+const archivo = Archivo({ subsets: ["latin"], variable: "--archivo" });
+const manrope = Manrope({ subsets: ["latin"], variable: "--manrope" });
+const urdu = Noto_Nastaliq_Urdu({ subsets: ["arabic"], variable: "--nastaliq" });
+const wordmark = Cormorant_Garamond({ subsets: ["latin"], weight: ["500"], variable: "--wordmark-font" });
+export const metadata: Metadata = { title: "Bitana's — Bridal & Salon, Peshawar · Islamabad", description: "Explore bridal and salon services at Bitana's in Peshawar and Islamabad." };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", colorScheme: "light" };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <head>
-        {/* Fonts exactly as the source loads them: Archivo 600–900, Manrope 400–800, Noto Nastaliq Urdu 500/700. */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap"
-          rel="stylesheet"
-        />
-      </head>
+    <html lang="en" className={`${archivo.variable} ${manrope.variable} ${urdu.variable} ${wordmark.variable}`}>
       <body>
-        <SiteProvider>
-          <div className="shell">
-            <TopBar />
-            {children}
-            <Footer />
-          </div>
-          <StickyBar />
-        </SiteProvider>
+        <a className="skip-link" href="#main">Skip to content</a>
+        <div className="shell">
+          <SiteHeader />
+          {children}
+          <footer className="site-footer wrap">
+            <a className="wordmark" href="#main">BITANA&apos;S <small>BRIDAL · SALON</small></a>
+            <p>Peshawar · Islamabad</p>
+            <a href="#booking">Contact a branch ↗</a>
+          </footer>
+        </div>
       </body>
     </html>
   );
